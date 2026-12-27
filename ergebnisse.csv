@@ -1,0 +1,26 @@
+gebiet,bereich,kennzahl,anzahl,bezugsgroesse,bezugsgroesse_anzahl,anteil_prozent
+Deutschland,Grundlage,Betriebe in OpenStreetMap,34409,,,
+Deutschland,Grundlage,Betriebe mit Website-Adresse,17756,,,
+Deutschland,Grundlage,Lebende Websites,15142,,,
+Deutschland,Grundlage,Am Handy gemessene Startseiten,14776,,,
+Hessen,Grundlage,Betriebe in OpenStreetMap,2587,,,
+Hessen,Grundlage,Betriebe mit Website-Adresse,1093,,,
+Hessen,Grundlage,Lebende Websites,921,,,
+Hessen,Grundlage,Am Handy gemessene Startseiten,907,,,
+Deutschland,Handy-Ansicht,Verkleinert wie am Computer,1538,gemessene Startseiten,14776,10.4
+Deutschland,Handy-Ansicht,Inhalt läuft seitlich über,264,gemessene Startseiten,14776,1.8
+Deutschland,Kontakt,Keine klickbare Telefonnummer,,gemessene Startseiten,14776,47
+Deutschland,Kontakt,Kein Formular,,gemessene Startseiten,14776,65
+Deutschland,Kontakt,Weder klickbare Telefonnummer noch Formular,,gemessene Startseiten,14776,34
+Deutschland,Technik,Bestätigt veraltet,1180,lebende Websites,15142,7.8
+Deutschland,Technik,Befund unsicher,882,,,
+Deutschland,Technik,WordPress,,lebende Websites,15142,25
+Deutschland,Technik,Baukasten,,lebende Websites,15142,12
+Deutschland,Technik,Kein https,,lebende Websites,15142,6
+Hessen,Handy-Ansicht,Am Handy in Ordnung,798,gemessene Startseiten,907,88
+Hessen,Handy-Ansicht,Verkleinert wie am Computer,91,gemessene Startseiten,907,10
+Hessen,Handy-Ansicht,Inhalt läuft seitlich über,18,gemessene Startseiten,907,2
+Hessen,Kontakt,Keine klickbare Telefonnummer,,gemessene Startseiten,907,50
+Hessen,Kontakt,Kein Formular,,gemessene Startseiten,907,62
+Hessen,Kontakt,Weder klickbare Telefonnummer noch Formular,,gemessene Startseiten,907,34
+Hessen,Technik,Bestätigt veraltet,73,lebende Websites,921,8
